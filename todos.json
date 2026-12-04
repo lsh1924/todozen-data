@@ -9,5 +9,6 @@
   {"id":"8","title":"英语四级考试","type":"todo","status":"open","due":"2026-12-12","notes":"具体开始时间未确认。"},
   {"id":"9","title":"气象学考试","type":"todo","status":"open","due":"2026-12-15","notes":"具体开始时间未确认。"},
   {"id":"10","title":"新媒体设计部会议（繁塔楼，教室待定）","type":"todo","status":"open","due":"2026-12-13 15:30","notes":"26新媒体设计部；全景拍全前后正向、左边右边；特写拍最后面、中间、贴脸三张。"},
-  {"id":"11","title":"打印四级准考证","type":"todo","status":"open","due":"","notes":"英语四级考试前完成打印。"}
+  {"id":"11","title":"打印四级准考证","type":"todo","status":"open","due":"","notes":"英语四级考试前完成打印。"},
+  {"id":"12","title":"去金融岛买波点衣服","type":"buy","status":"open","due":"","notes":"金融岛门店；波点款式衣服。"}
 ]
